@@ -2,7 +2,7 @@
 title: "Hermetica"
 excerpt: "Hermetica: version control for wet lab protocols."
 collection: software
-date: 2025-12-01
+date: 2026-04-01
 ---
 
 Hermetica brings version control to wet lab protocols. Protocols are pulled from multiple sources and pinned through a protocol lock file, providing strict version control of what was actually run at the bench.

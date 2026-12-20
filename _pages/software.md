@@ -32,6 +32,9 @@ OCR + LLM lab note augmentation. Scanned lab notes are converted to markdown by 
 ## [Timekeeper](https://github.com/patrickCNMartin/timekeeper)
 Mac and Windows app for core facility meetings. Pulls recent service requests from the iLab API and builds the meeting PowerPoint deck and a TSV summary table comparing requested and submitted samples.
 
+## [AckFinder](https://github.com/lehtiolab/AckFinder)
+Finds publications that credit a core facility, checks each against the paper's full text and writes yearly reports. Rule-based, with no language model. Also used by other facilities on SciLifeLab's proteomics platform.
+
 
 ---
 

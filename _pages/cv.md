@@ -9,6 +9,12 @@ redirect_from:
 
 {% include base_path %}
 
+Profile
+======
+
+Molecular biologist turned bioinformatician, building research infrastructure that makes laboratory and computational work traceable, reproducible and easier to share. I lead the development of Lab Brain, a shared knowledge base maintained with AI agents, at Karolinska Institutet and SciLifeLab. My earlier work includes Vesalius, a spatial omics method published in *Molecular Systems Biology* and *Nature Communications*.
+
+
 Education
 ======
 
@@ -46,13 +52,14 @@ Work experience
 ======
 
 ## Bioinformatics Data Engineer & Research Infrastructure Specialist
-**Karolinska Institute & SciLifeLab**  
+**Karolinska Institutet & SciLifeLab**  
 *Stockholm, Sweden*  
 **April 2026 - Present**  
-- Development of research infrastructure tools
-- Integration of AI/LLMs into scientific workflows
-- Providing Bioinformatics and AI support
-- Futurism Workshops
+- Work mainly for the proteomics core facility in the Lehtiö Lab and for SciLifeLab's Integrated Data Services
+- Lead the development of Lab Brain, tools and skills for AI agents that maintain a lab's shared knowledge base
+- Built Hermetica (version control for wet-lab protocols) and metaSolid (metadata harmonization with embeddings and LLMs)
+- Build core facility tools: Timekeeper (meeting reports), Iris (digitizing lab notes) and AckFinder (finding papers that credit a facility), which is also used by other facilities on SciLifeLab's proteomics platform
+- Contribute to Kantele, the lab's proteomics data platform
 
 ---
 
@@ -125,15 +132,19 @@ Skills
 ## Computational Skills
 •	High proficiency with R. Developer and maintainer of the Vesalius R package (GitHub-Molecular Systems Biology and Nature Communications publication), the ChIPanalyser package (Computational and Structural Biotechnology Journal - maintained on Bioconductor since 2018), the lighteR package (GitHub), and the Kuresi package (GitHub)
 
-•	Proficient with python and Julia 
+•	High proficiency with Python: developer of Lab Brain, Hermetica, metaSolid, Iris, Timekeeper and AckFinder (GitHub)
 
-•	Experience with containerization and reproducible environments (Docker, Apptainer, Nix, uv, conda)
+•	Proficient with Julia
+
+•	Experience with containerization and reproducible environments (Docker, Apptainer, Nix, pixi, uv, conda)
 
 •	Experience with bash, shell-scripting, UNIX and HPC environments
 
 •	Experience with version control (git, CI/CD GitHub actions)
 
 • Experience with REST API integration and tooling; some API development.
+
+•	Experience contributing to a web platform built on Django, PostgreSQL and Svelte
 
 •	Experience with parallel and distributed computing (Future, Dask, DaskML)
 
@@ -155,7 +166,9 @@ Skills
 
 •	Experience with Genetic Algorithms, Biophysical Modelling, Computer Vision, Clustering, Dimensionality Reduction, ML/DL/AI Frameworks (PyTorch, TensorFlow, scikit-learn), Regression, Statistical Analysis, Synthetic data, Data integration
 
-• Experience with local LLM deployment, AI coding agents, and AI integration.
+•	Experience with LLMs in research: agent skills, AI coding agents, semantic embeddings, local models (Ollama) and OCR pipelines
+
+•	Working knowledge of mass spectrometry proteomics
 
 
 ---
@@ -351,7 +364,7 @@ Teaching
 ## Teaching
 
 ### Futurism - Exploring strategic planning tools  
-**Lehtiö Lab Retreat - Karolinska Institute - SciLifeLab**  
+**Lehtiö Lab Retreat - Karolinska Institutet - SciLifeLab**  
 *Stockholm, Sweden*  
 **September 2026**  
 - Lecture and workshop on exploring futures in academic research
@@ -397,7 +410,7 @@ Teaching
 ### Master's Student Supervision  
 **Cedars-Sinai Medical Center - Soongsil University**  
 *Los Angeles, USA - Seoul, Korea*  
-**July 2024 - Current**  
+**July 2024 - March 2026**  
 - Supervision of project students working on the development of Multi-scale spatial methods
 
 ### Master's Student Supervision  

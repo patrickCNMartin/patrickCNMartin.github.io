@@ -2,7 +2,7 @@
 title: "metaSolid"
 excerpt: "metaSolid: LLM and embedding driven meta data harmonization."
 collection: software
-date: 2025-12-01
+date: 2026-05-01
 ---
 
 metaSolid is a Python package for meta data harmonization. It integrates local and cloud based LLMs together with semantic embedding models to convert messy, inconsistent meta data fields into harmonized ones.

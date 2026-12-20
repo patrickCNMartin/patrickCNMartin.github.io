@@ -16,7 +16,7 @@ author_profile: true
 ## Teaching
 
 ### Futurism - Exploring strategic planning tools  
-**Lehtiö Lab Retreat - Karolinska Institute - SciLifeLab**  
+**Lehtiö Lab Retreat - Karolinska Institutet - SciLifeLab**  
 *Stockholm, Sweden*  
 **September 2026**  
 - Lecture and workshop on exploring futures in academic research
@@ -62,7 +62,7 @@ author_profile: true
 ### Master's Student Supervision  
 **Cedars-Sinai Medical Center - Soongsil University**  
 *Los Angeles, USA - Seoul, Korea*  
-**July 2024 - Current**  
+**July 2024 - March 2026**  
 - Supervision of project students working on the development of Multi-scale spatial methods
 
 ### Master's Student Supervision  

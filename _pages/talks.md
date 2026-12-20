@@ -18,7 +18,7 @@ author_profile: true
 -->
 ## Presentations  
 
-**Invited Speaker**: *Mapping spatial omics when tissue architecture doesn’t match*  
+**Selected Speaker**: *Mapping spatial omics when tissue architecture doesn’t match*  
 **Event**: ISMB24  
 **Location**: Montreal, Canada  
 **Date**: July 2024  
